@@ -1,0 +1,328 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    /* border: 1px solid black; */
+
+}
+
+.container {
+    height: 100vh;
+    width: 100%;
+    background-image: url(./photo/sunbelievably\ good\ 1920x715\ \(1\).jpg);
+    background-position: center;
+    background-size: contain;
+
+
+
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #11568D;
+    padding-bottom: 25px;
+
+
+
+    ul {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        top: 11px;
+        left: 10px;
+        gap: 35px;
+
+    }
+
+    li {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 16px;
+        color: white;
+        font-weight: bolder;
+    }
+
+}
+
+.logo {
+    font-size: 20px;
+    color: white;
+    gap: 40px;
+    position: relative;
+    top: 13px;
+    right: 80px;
+}
+
+.back {
+    position: absolute;
+    right: 0px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    top: 550px;
+}
+
+.back img {
+    height: 150px;
+    width: 420px;
+    position: relative;
+    bottom: 20px;
+}
+
+.box {
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.dab1 {
+    margin-left: 100px;
+}
+
+.dab3 {
+    margin-right: 100px;
+
+}
+
+.bow {
+
+    height: 100vh;
+    width: 100%;
+    display: grid;
+   grid-template-columns: repeat(4, 1fr);
+
+}
+
+.bol{
+    height: 100vh;
+    width: 100%;
+    background-image:url(./photo/Sky\ background\ 1920x400.jpg) ;
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+overflow: hidden;
+img{
+    position: relative;
+    right: 250px;
+}
+
+}
+
+@media (max-width: 425px) {
+    
+    .container {
+        width: 100%;
+        overflow-x: hidden;
+    }
+    
+    .nav {
+        flex-direction: column;
+        padding: 10px;
+        height: auto;
+    }
+    
+    .nav img {
+        position: static !important;
+        left: 0 !important;
+        top: 0 !important;
+        margin: 10px auto !important;
+        display: block;
+        max-width: 150px;
+    }
+    
+    .nav ul {
+        flex-direction: column;
+        padding: 0;
+        margin: 20px 0;
+        text-align: center;
+    }
+    
+    .nav ul li {
+        margin: 10px 0;
+        font-size: 14px;
+    }
+    
+    .nav i.fa-magnifying-glass {
+        position: static !important;
+        margin: 10px auto;
+        display: block;
+        text-align: center;
+    }
+    
+    .logo {
+        justify-content: center;
+        margin: 10px 0;
+    }
+    
+    .container img[src="./photo/chip3.png"],
+    .container img[src="./photo/chip4.png"] {
+        display: none !important;
+    }
+    
+    .back {
+        height: 300px;
+        overflow: hidden;
+    }
+    
+    .back img {
+        width: 100%;
+        height: auto;
+    }
+    
+    h2 {
+        position: static !important;
+        text-align: center;
+        font-size: 24px !important;
+        margin: 20px 0 !important;
+        padding: 0 20px;
+    }
+    
+    .box {
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .dab1, .dab2, .dab3 {
+        width: 100% !important;
+        margin: 20px 0;
+        text-align: center;
+    }
+    
+    .dab1 img, .dab2 img, .dab3 img {
+        height: 200px !important;
+        width: auto;
+        margin: 0 auto !important;
+    }
+    
+    .dab1 h1, .dab2 h1, .dab3 h1 {
+        position: static !important;
+        font-size: 20px !important;
+        margin: 10px 0;
+    }
+    
+    .dab1 p, .dab2 p, .dab3 p {
+        position: static !important;
+        margin: 20px auto !important;
+    }
+    
+    .dab1 div, .dab2 div, .dab3 div {
+        left: 0 !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    
+    /* Check us out heading */
+    .box div h1 {
+        position: static !important;
+        left: 0 !important;
+        top: 0 !important;
+        text-align: center;
+        font-size: 28px !important;
+        margin: 30px 0;
+    }
+    
+    .bow div {
+        grid-template-columns: repeat(2, 1fr) !important;
+        left: 0 !important;
+        padding: 10px;
+        gap: 10px;
+    }
+    
+    .bow img {
+        height: auto !important;
+        width: 100% !important;
+        max-width: 190px;
+    }
+    
+    section + div h3 {
+        font-size: 18px !important;
+        padding: 0 20px;
+        text-align: center;
+    }
+    
+    section + div + div {
+        font-size: large !important;
+        gap: 15px !important;
+    }
+    
+    .bol {
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .bol img[src="./photo/chip2.png"],
+    .bol img[src="./photo/chip1.png"] {
+        display: none !important;
+    }
+    
+    .bol > img {
+        width: 100%;
+        height: auto;
+    }
+    
+    .bol div {
+        position: static !important;
+        top: 0 !important;
+        left: 0 !important;
+    }
+    
+    .bol h1 {
+        font-size: 24px !important;
+        text-align: center;
+        margin: 30px 20px !important;
+    }
+    
+    .bol button {
+        margin: 20px auto !important;
+        display: block;
+    }
+    
+    footer {
+        position: relative !important;
+        padding: 20px 10px;
+        height: auto !important;
+    }
+    
+    footer img[src="./photo/chip3.png"] {
+        display: none !important;
+    }
+    
+    footer > div {
+        position: static !important;
+        top: 0 !important;
+        margin: 20px 0;
+    }
+    
+    footer > div:nth-of-type(2) {
+        flex-direction: column;
+        gap: 15px !important;
+    }
+    
+    footer > div:nth-of-type(2) h4 {
+        font-size: 14px;
+    }
+    
+    footer ul {
+        flex-direction: column !important;
+        position: static !important;
+        padding: 0;
+        gap: 10px !important;
+        font-size: 14px !important;
+    }
+    
+    footer ul li {
+        text-align: center;
+    }
+    
+    footer p {
+        position: static !important;
+        font-size: 12px;
+        text-align: center;
+        padding: 20px 10px 0;
+    }
+}
